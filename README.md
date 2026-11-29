@@ -1,0 +1,2 @@
+# Household-Energy-Consumption-Clustering-GEN_AI-PROMPT_ENG-IBM-_3RD_SEM_MAJOR_PROJECT
+An AI/ML-based household energy consumption analysis system that uses K-Means, Agglomerative Clustering, and DBSCAN to identify household electricity usage patterns. Built with Python, Scikit-learn, and Streamlit, featuring data preprocessing, behavioural segmentation, model evaluation, interactive visualisations, and energy-saving recommendations.
